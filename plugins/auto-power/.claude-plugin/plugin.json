@@ -1,0 +1,17 @@
+{
+  "name": "auto-power",
+  "version": "1.0.0",
+  "description": "Ends each answer with a choice of next step and the effort level that step deserves, so you stop overpaying for easy work.",
+  "author": {
+    "name": "Carlos Gameiro",
+    "url": "https://github.com/Loogatoxx"
+  },
+  "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/auto-power",
+  "repository": "https://github.com/Loogatoxx/claude-code-workflows",
+  "license": "MIT",
+  "keywords": [
+    "effort",
+    "planning",
+    "cost"
+  ]
+}

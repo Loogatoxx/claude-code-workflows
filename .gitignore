@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+
+# Secrets et binaires — jamais suivis
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+local.properties
+*.apk
+*.aab
+
+# Journaux du pont Codex
+.codex-log/

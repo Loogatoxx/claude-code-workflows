@@ -1,0 +1,17 @@
+{
+  "name": "grill-me",
+  "version": "1.0.0",
+  "description": "Slash command that interviews you, one sharp question at a time, until what you really want is on the table — before any code is written.",
+  "author": {
+    "name": "Carlos Gameiro",
+    "url": "https://github.com/Loogatoxx"
+  },
+  "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/grill-me",
+  "repository": "https://github.com/Loogatoxx/claude-code-workflows",
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "requirements",
+    "interview"
+  ]
+}

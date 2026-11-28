@@ -1,0 +1,143 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "loogatoxx",
+  "description": "Claude Code workflows by Loogatoxx: skills, commands and hooks for spec-first, multi-agent, token-aware development.",
+  "owner": {
+    "name": "Carlos Gameiro",
+    "url": "https://github.com/Loogatoxx"
+  },
+  "plugins": [
+    {
+      "name": "grill-me",
+      "description": "Slash command that interviews you, one sharp question at a time, until what you really want is on the table — before any code is written.",
+      "author": {
+        "name": "Carlos Gameiro",
+        "url": "https://github.com/Loogatoxx"
+      },
+      "source": "./plugins/grill-me",
+      "category": "productivity",
+      "keywords": [
+        "planning",
+        "requirements",
+        "interview"
+      ],
+      "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/grill-me"
+    },
+    {
+      "name": "coach-dev",
+      "description": "Daily 30–45 minute coding lesson on your own projects: explain, predict, verify. Progress is logged in plain Markdown files so nothing is lost between sessions.",
+      "author": {
+        "name": "Carlos Gameiro",
+        "url": "https://github.com/Loogatoxx"
+      },
+      "source": "./plugins/coach-dev",
+      "category": "learning",
+      "keywords": [
+        "learning",
+        "coaching",
+        "education"
+      ],
+      "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/coach-dev"
+    },
+    {
+      "name": "project-journal",
+      "description": "Keeps a prompt log in every code project: what you asked, what the AI answered, what changed, and why. Asks once about the GitHub repo.",
+      "author": {
+        "name": "Carlos Gameiro",
+        "url": "https://github.com/Loogatoxx"
+      },
+      "source": "./plugins/project-journal",
+      "category": "productivity",
+      "keywords": [
+        "journal",
+        "documentation",
+        "workflow"
+      ],
+      "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/project-journal"
+    },
+    {
+      "name": "auto-power",
+      "description": "Ends each answer with a choice of next step and the effort level that step deserves, so you stop overpaying for easy work.",
+      "author": {
+        "name": "Carlos Gameiro",
+        "url": "https://github.com/Loogatoxx"
+      },
+      "source": "./plugins/auto-power",
+      "category": "productivity",
+      "keywords": [
+        "effort",
+        "planning",
+        "cost"
+      ],
+      "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/auto-power"
+    },
+    {
+      "name": "multi-ai-bridge",
+      "description": "Sets up Claude Code as the lead agent of a project and bridges it to Codex (bridge script) and Gemini (agy-bridge MCP) for delegated work and cross-reviews.",
+      "author": {
+        "name": "Carlos Gameiro",
+        "url": "https://github.com/Loogatoxx"
+      },
+      "source": "./plugins/multi-ai-bridge",
+      "category": "development",
+      "keywords": [
+        "codex",
+        "gemini",
+        "multi-agent",
+        "delegation",
+        "mcp"
+      ],
+      "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/multi-ai-bridge"
+    },
+    {
+      "name": "token-economy",
+      "description": "Rules for spending fewer tokens: when to start a new session, how to break loops, when to delegate to a subagent, and how to keep the context short.",
+      "author": {
+        "name": "Carlos Gameiro",
+        "url": "https://github.com/Loogatoxx"
+      },
+      "source": "./plugins/token-economy",
+      "category": "productivity",
+      "keywords": [
+        "tokens",
+        "context",
+        "cost",
+        "subagents"
+      ],
+      "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/token-economy"
+    },
+    {
+      "name": "secret-guard",
+      "description": "PreToolUse hook that blocks a git commit when the staged changes contain a .env file, a signing key or something that looks like an API key.",
+      "author": {
+        "name": "Carlos Gameiro",
+        "url": "https://github.com/Loogatoxx"
+      },
+      "source": "./plugins/secret-guard",
+      "category": "security",
+      "keywords": [
+        "security",
+        "secrets",
+        "git",
+        "hooks"
+      ],
+      "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/secret-guard"
+    },
+    {
+      "name": "read-guard",
+      "description": "PreToolUse hook that stops Claude from reading a huge file in one go and points it to offset/limit, grep or a subagent instead.",
+      "author": {
+        "name": "Carlos Gameiro",
+        "url": "https://github.com/Loogatoxx"
+      },
+      "source": "./plugins/read-guard",
+      "category": "productivity",
+      "keywords": [
+        "tokens",
+        "context",
+        "hooks"
+      ],
+      "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/read-guard"
+    }
+  ]
+}

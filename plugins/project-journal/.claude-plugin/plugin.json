@@ -1,0 +1,17 @@
+{
+  "name": "project-journal",
+  "version": "1.0.0",
+  "description": "Keeps a prompt log in every code project: what you asked, what the AI answered, what changed, and why. Asks once about the GitHub repo.",
+  "author": {
+    "name": "Carlos Gameiro",
+    "url": "https://github.com/Loogatoxx"
+  },
+  "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/project-journal",
+  "repository": "https://github.com/Loogatoxx/claude-code-workflows",
+  "license": "MIT",
+  "keywords": [
+    "journal",
+    "documentation",
+    "workflow"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "read-guard",
+  "version": "1.0.0",
+  "description": "PreToolUse hook that stops Claude from reading a huge file in one go and points it to offset/limit, grep or a subagent instead.",
+  "author": {
+    "name": "Carlos Gameiro",
+    "url": "https://github.com/Loogatoxx"
+  },
+  "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/read-guard",
+  "repository": "https://github.com/Loogatoxx/claude-code-workflows",
+  "license": "MIT",
+  "keywords": [
+    "tokens",
+    "context",
+    "hooks"
+  ]
+}

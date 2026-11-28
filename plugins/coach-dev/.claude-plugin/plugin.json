@@ -1,0 +1,17 @@
+{
+  "name": "coach-dev",
+  "version": "1.0.0",
+  "description": "Daily 30–45 minute coding lesson on your own projects: explain, predict, verify. Progress is logged in plain Markdown files so nothing is lost between sessions.",
+  "author": {
+    "name": "Carlos Gameiro",
+    "url": "https://github.com/Loogatoxx"
+  },
+  "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/coach-dev",
+  "repository": "https://github.com/Loogatoxx/claude-code-workflows",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "coaching",
+    "education"
+  ]
+}

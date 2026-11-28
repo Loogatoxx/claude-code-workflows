@@ -1,0 +1,18 @@
+{
+  "name": "token-economy",
+  "version": "1.0.0",
+  "description": "Rules for spending fewer tokens: when to start a new session, how to break loops, when to delegate to a subagent, and how to keep the context short.",
+  "author": {
+    "name": "Carlos Gameiro",
+    "url": "https://github.com/Loogatoxx"
+  },
+  "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/token-economy",
+  "repository": "https://github.com/Loogatoxx/claude-code-workflows",
+  "license": "MIT",
+  "keywords": [
+    "tokens",
+    "context",
+    "cost",
+    "subagents"
+  ]
+}

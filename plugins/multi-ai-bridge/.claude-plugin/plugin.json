@@ -1,0 +1,19 @@
+{
+  "name": "multi-ai-bridge",
+  "version": "1.0.0",
+  "description": "Sets up Claude Code as the lead agent of a project and bridges it to Codex (bridge script) and Gemini (agy-bridge MCP) for delegated work and cross-reviews.",
+  "author": {
+    "name": "Carlos Gameiro",
+    "url": "https://github.com/Loogatoxx"
+  },
+  "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/multi-ai-bridge",
+  "repository": "https://github.com/Loogatoxx/claude-code-workflows",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "gemini",
+    "multi-agent",
+    "delegation",
+    "mcp"
+  ]
+}

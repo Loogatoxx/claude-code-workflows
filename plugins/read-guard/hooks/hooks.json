@@ -1,0 +1,17 @@
+{
+  "description": "Stops full reads of very large files and suggests a targeted read",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/read_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
