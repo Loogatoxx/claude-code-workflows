@@ -138,6 +138,24 @@
         "hooks"
       ],
       "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/read-guard"
+    },
+    {
+      "name": "chaos-qa-engineer",
+      "description": "Stress-tests an app's interactive UI — rage-clicks, open/cancel loops, mid-flight navigation, poison inputs, hard refresh — to kill dead buttons, double submissions and stuck loaders, with real tests as proof.",
+      "author": {
+        "name": "Carlos Gameiro",
+        "url": "https://github.com/Loogatoxx"
+      },
+      "source": "./plugins/chaos-qa-engineer",
+      "category": "development",
+      "keywords": [
+        "testing",
+        "qa",
+        "playwright",
+        "ui",
+        "state"
+      ],
+      "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/chaos-qa-engineer"
     }
   ]
 }

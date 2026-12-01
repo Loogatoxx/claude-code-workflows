@@ -1,0 +1,19 @@
+{
+  "name": "chaos-qa-engineer",
+  "version": "1.0.0",
+  "description": "Stress-tests an app's interactive UI — rage-clicks, open/cancel loops, mid-flight navigation, poison inputs, hard refresh — to kill dead buttons, double submissions and stuck loaders, with real tests as proof.",
+  "author": {
+    "name": "Carlos Gameiro",
+    "url": "https://github.com/Loogatoxx"
+  },
+  "homepage": "https://github.com/Loogatoxx/claude-code-workflows/tree/main/plugins/chaos-qa-engineer",
+  "repository": "https://github.com/Loogatoxx/claude-code-workflows",
+  "license": "MIT",
+  "keywords": [
+    "testing",
+    "qa",
+    "playwright",
+    "ui",
+    "state"
+  ]
+}

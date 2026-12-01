@@ -33,6 +33,7 @@ Replace `token-economy` with any plugin below. Restart Claude Code after install
 | 📏 | **[read-guard](plugins/read-guard)** | hook | Claude reads a 5,000-line log to find one error, and pays for it on every later call. This hook stops full reads of huge files and points to a targeted read. |
 | 📓 | **[project-journal](plugins/project-journal)** | skill | Six months later, nobody knows why the code looks like this. A prompt log in every project: what was asked, what changed, and why. |
 | ⚡ | **[auto-power](plugins/auto-power)** | skill | Every request runs at the same effort, easy or hard. Each answer ends with a choice of next step and the effort level it deserves. |
+| 💥 | **[chaos-qa-engineer](plugins/chaos-qa-engineer)** | skill | The AI clicks through a feature once and says "it works". This stress-tests the UI — rage-clicks, open/cancel loops, poison inputs, hard refresh — and proves the fixes with real tests. |
 | 🎓 | **[coach-dev](plugins/coach-dev)** | skill | AI writes code faster than you learn it. A daily 30–45 minute lesson on your own code: explain, predict, verify, with progress kept in plain files. |
 
 Also in this repo:
